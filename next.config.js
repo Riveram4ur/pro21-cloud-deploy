@@ -1,5 +1,9 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  // Build standalone: empaqueta un server.js mínimo con solo las dependencias
+  // de producción usadas, para la imagen Docker (ver Dockerfile).
+  output: 'standalone',
+
   // Imágenes: permitir dominio de Cloudflare R2
   images: {
     // AVIF primero (≈30-40 % más liviano que WebP en fotos); WebP como respaldo.
